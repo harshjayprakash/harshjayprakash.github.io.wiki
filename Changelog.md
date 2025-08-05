@@ -16,7 +16,7 @@
 * Removed Redundant Alternative Text.
 * Updated Node Packages.
 
-### Version 4006.0 - 20/07/2020
+### Version 4006.0 - 20/07/2025
 
 * Improved Navigation.
   * Added Material Icons.
@@ -33,7 +33,7 @@
 * Updated Home Content to Show Select Projects Only.
 * Updated Hero Section Design.
 
-### Version 4005.x
+### Version 4005.0 - 03/05/2025
 
 * Migrated to Vue Composition API (with Setup Tag).
 * Reconstructed.
@@ -54,7 +54,7 @@
 * Removed Rounded Corners.
 * Updated All Screenshots for Consistency.
 
-### Version 4004.1
+### Version 4004.1 - 24/03/2025
 
 * Reduced Link Breaks.
 * Updated Data Store Retrieval.
@@ -66,7 +66,7 @@
 * Simplified Component Templates and Styles
 * Updated Card Height.
 
-### Version 4004.0
+### Version 4004.0 - 20/03/2025
 
 * New Custom Component System.
 * Implemented Project Filter System.
