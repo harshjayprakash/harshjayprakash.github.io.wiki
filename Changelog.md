@@ -1,12 +1,5 @@
 ## Version History
 
-| Epoch  | Details |
-| :----- | :------ |
-| 4      | Vue.js  |
-| 3      | Angular |
-| 2      | React   |
-| 1      | Vanilla | 
-
 ### Version 4006.1 - 01/08/2025
 
 * Updated Action Icon Navigation Styles.
