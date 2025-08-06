@@ -10,7 +10,7 @@
 
 <p align="center">
   <img 
-    src="./assets/design-annotated/skip-nav.png"
+    src="./assets/design-annotated/header-nav.png"
     alt="">
 </p>
 
