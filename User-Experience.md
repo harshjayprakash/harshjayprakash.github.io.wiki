@@ -24,6 +24,13 @@ The underline is decorative pseudo-element that indicates to the user what page 
 currently active. For visually impaired people, the `aria-current` attribute has the value
 of `page`.
 
+<p align="center">
+  <img 
+    src="./assets/design-annotated/mobile-nav.png"
+    alt="">
+</p>
+
+
 ## Focal Point
 
 <p align="center">
