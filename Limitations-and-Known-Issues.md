@@ -1,13 +1,4 @@
-- [Open Issues](#open-issues)
-  - [Newly available `light-dark` css function is used](#newly-available-light-dark-css-function-is-used)
-  - [The `/alpha` route is not avilable for public use](#the-alpha-route-is-not-avilable-for-public-use)
-  - [Navigation may not reset page position](#navigation-may-not-reset-page-position)
-  - [Images may take a while to load](#images-may-take-a-while-to-load)
-  - [Material Icons may take a while to load](#material-icons-may-take-a-while-to-load)
-
-## Open Issues
-
-### Newly available `light-dark` css function is used
+## Newly available `light-dark` css function is used
 
 | Status | Originating Version | History |
 | :----- | :------------------ | :------ |
@@ -20,7 +11,7 @@ older browsers versions. For more information, visit the MDN Web Docs: <https://
 of their preferred browser.
 
 
-### The `/alpha` route is not avilable for public use
+## The `/alpha` route is not avilable for public use
 
 | Status | Originating Version | History |
 | :----- | :------------------ | :------ |
@@ -35,7 +26,7 @@ links are available.
 **Next Steps**: The alpha route will be removed in future versions when a development
 sprint has been completed.
 
-### Navigation may not reset page position
+## Navigation may not reset page position
 
 | Status | Originating Version | History |
 | :----- | :------------------ | :------ |
@@ -48,7 +39,7 @@ top when navigating. This is because of the component library using a generic
 **Next Step**: The implementation of the links will be updated to use semantic HTML
 components instead of the generic version.
 
-### Images may take a while to load
+## Images may take a while to load
 
 | Status | Originating Version | History |
 | :----- | :------------------ | :------ |
@@ -60,7 +51,7 @@ the recommended AVIF or WEBP formats.
 **Next Steps**: These new formats will be added with the previous as a compability
 fallback.
 
-### Material Icons may take a while to load
+## Material Icons may take a while to load
 
 | Status | Originating Version | History |
 | :----- | :------------------ | :------ |
