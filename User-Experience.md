@@ -12,7 +12,7 @@
 
 <p align="center">
   <img 
-    src="./assets/design-annotated/skip-nav.png" 
+    src="./assets/design-annotated/ppw-feature-skip-nav.png" 
     alt="Skip Navigation Link - Annotated"
     title="Skip Navigation Link - Annotated">
 </p>
@@ -30,7 +30,7 @@ implemented to denote the current page.
 
 <p align="center">
   <img 
-    src="./assets/design-annotated/header-nav.png"
+    src="./assets/design-annotated/ppw-feature-desktop-nav.png"
     alt="Desktop Navigation and Header - Annotated"
     title="Desktop Navigation and Header - Annotated">
 </p>
@@ -41,7 +41,7 @@ pseudo-element, it expands to the maximum width of the link when on hover.
 
 <p align="center">
   <img 
-    src="./assets/design-annotated/mobile-nav.png"
+    src="./assets/design-annotated/ppw-feature-mobile-nav.png"
     alt="Mobile Navigation - Annotated"
     title="Mobile Navigation - Annotated">
 </p>
@@ -54,7 +54,7 @@ increased padding for an easier hitbox on touch screen devices.
 
 <p align="center">
   <img 
-    src="./assets/design-annotated/highlight-focal.png"
+    src="./assets/design-annotated/ppw-feature-focal-point.png"
     alt="Headline Title, Focal Point - Annotated"
     title="Headline Title, Focal Point - Annotated">
 </p>
@@ -66,7 +66,7 @@ loaded. This is highlighted as it is the role and title that I've given myself.
 
 <p align="center">
   <img 
-    src="./assets/design-annotated/link.png"
+    src="./assets/design-annotated/ppw-feature-link-variants.png"
     alt="Link Styled - Annotated"
     title="Link Styled - Annotated">
 </p>
@@ -82,7 +82,7 @@ distinctly different to the cursor hover effect - an amber outline.
 
 <p align="center">
   <img 
-    src="./assets/design-annotated/xbk-reference.png"
+    src="./assets/design-annotated/ppw-feature-xbk-ref.png"
     alt="Box Hero Decoration - Annotated"
     title="Box Hero Decoration - Annotated">
 </p>
@@ -96,7 +96,7 @@ of these are randomly generated every time.
 
 <p align="center">
   <img 
-    src="./assets/design-annotated/text-variants.png"
+    src="./assets/design-annotated/ppw-feature-text-variants.png"
     alt="Text Style Variance - Annotated"
     title="Text Style Variance - Annotated">
 </p>
@@ -116,7 +116,7 @@ minimum standard.
 
 <p align="center">
   <img 
-    src="./assets/design-annotated/project-filter.png"
+    src="./assets/design-annotated/ppw-feature-filter.png"
     alt="Project Filter and Counter - Annotated"
     title="Project Filter and Counter - Annotated">
 </p>
@@ -133,7 +133,7 @@ always display the number of projects.
 
 <p align="center">
   <img 
-    src="./assets/design-annotated/footer.png"
+    src="./assets/design-annotated/ppw-feature-footer.png"
     alt="Footer - Annotated"
     title="Footer - Annotated">
 </p>
