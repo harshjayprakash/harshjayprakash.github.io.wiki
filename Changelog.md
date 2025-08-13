@@ -1,5 +1,36 @@
 ## Version History
 
+### Version 4006.2 - 12/08/2025 (Current Version)
+
+* Updated Project Page Icon. (`workspace` -> `work`).
+* Updated Focus Style to Use Variable.
+* Rearrange Hero Section
+  * Decouple "scroll to explore" from Dot Container.
+* Updated Material Icons Import.
+* Updated Highlight Tint Variant of Badge inline with WCAG AAA Contrast.
+* Updated Footer.
+  * Moved Website Phase from Header to Footer.
+  * Updated Website Phase Badge Style to Highlight Tint.
+  * Add Codename.
+* Updated Mobile Navigation
+  * Added Current Page Tool-tip on Navigate.
+* Fixed External Links to Open in a New Window.
+* Fixed Issue where Navigating will Not Reset the Page Position.
+* Updated Project Data
+  * Added Optional Headline Field to Projects Interface.
+* Added Visual Dividers Between Logical Sections.
+* Added Hover Effects to Dots in Container.
+* Added New Codename "Vitriol" to Project.
+* Updated Home Bio Section.
+  * Simplified into Bullet Points.
+  * Updated Read More to Button from Link.
+* Updated About Page
+ * Reorganised Content
+ * Added New "Philosophy" Section.
+ * Shortened Opening Paragraph.
+* Updated Node Dependencies.
+
+
 ### Version 4006.1 - 01/08/2025
 
 * Updated Action Icon Navigation Styles.
