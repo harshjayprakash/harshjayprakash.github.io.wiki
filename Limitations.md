@@ -51,6 +51,7 @@ versions.
 ## Archived Issues
 
 | Summary | Status | Last Updated |
+| :------ | :----- | :----------- |
 | The non-public `/alpha` route. | Resolved | 12-08-2025 |
 
 
