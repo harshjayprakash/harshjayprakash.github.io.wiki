@@ -25,9 +25,9 @@
   * Simplified into Bullet Points.
   * Updated Read More to Button from Link.
 * Updated About Page
- * Reorganised Content
- * Added New "Philosophy" Section.
- * Shortened Opening Paragraph.
+  * Reorganised Content
+  * Added New "Philosophy" Section.
+  * Shortened Opening Paragraph.
 * Updated Node Dependencies.
 
 
